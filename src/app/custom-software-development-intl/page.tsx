@@ -187,7 +187,6 @@ export default function CustomSoftwareLandingPageIntl() {
               </p>
               <div className="mt-5">
                 <HeroLeadForm
-                  currency="usd"
                   source="custom-software-landing-hero-intl"
                 />
               </div>
@@ -453,7 +452,6 @@ export default function CustomSoftwareLandingPageIntl() {
                 </div>
 
                 <HeroLeadForm
-                  currency="usd"
                   source="custom-software-landing-cta-intl"
                 />
               </div>
