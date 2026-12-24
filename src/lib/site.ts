@@ -20,7 +20,7 @@ export const site = {
   region: "Karnataka",
   country: "IN",
   email: "buildwithus@trikonatech.com",
-  phones: ["+91 96204 23719", "+91 81970 59845"],
+  phones: ["+91 89253 26869"],
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/company/trikonatech/" },
     { label: "Instagram", href: "https://www.instagram.com/trikona.tech/" },
