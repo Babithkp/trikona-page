@@ -41,12 +41,6 @@ const contactDetails = [
     href: `tel:${site.phones[0].replace(/\s/g, "")}`,
   },
   {
-    icon: Phone,
-    label: "Alternate",
-    value: site.phones[1],
-    href: `tel:${site.phones[1].replace(/\s/g, "")}`,
-  },
-  {
     icon: MapPin,
     label: "Studio",
     value: `${site.locality}, ${site.region}, India`,
